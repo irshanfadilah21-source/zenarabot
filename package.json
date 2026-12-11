@@ -1,0 +1,9 @@
+{
+  "name": "zenara",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot WhatsApp resmi (Cloud API) untuk Vercel",
+  "engines": { "node": ">=20" },
+  "dependencies": { "sharp": "^0.33.5" },
+  "scripts": { "test": "node test/run.js" }
+}
