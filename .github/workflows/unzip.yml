@@ -1,0 +1,19 @@
+name: Unzip
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o Zenara_v1.zip
+          cp -r Zenara/. .
+          rm -rf Zenara Zenara_v1.zip
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Tambah Zenara"
+          git push
